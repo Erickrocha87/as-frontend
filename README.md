@@ -211,7 +211,13 @@ _(a preencher)_
 
 ## 9. Declaração de uso de ferramentas de IA
 
-_(a preencher)_
+Foi utilizado o assistente de código **Claude Code** (Anthropic) como apoio:
+
+- no **desenvolvimento** do projeto (estrutura inicial, componentes, páginas, Context API e serviços);
+- na **correção** de erros e ajustes do código;
+- na **escrita do README**.
+
+Todo o código entregue foi revisado e é de responsabilidade do autor, que se compromete a explicá-lo na arguição.
 
 ## 10. Funcionalidades opcionais implementadas
 
