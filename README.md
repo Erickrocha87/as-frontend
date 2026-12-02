@@ -207,7 +207,7 @@ A mensagem de erro aparece abaixo do campo (`role="alert"`, ligada ao campo por 
 
 ## 8. Decisões técnicas e dificuldades encontradas
 
-_(a preencher)_
+Nenhuma dificuldade, apenas consultar sintaxes e relembrar como utilizar o JSON server
 
 ## 9. Declaração de uso de ferramentas de IA
 
