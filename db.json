@@ -1,0 +1,20 @@
+{
+  "produtos": [
+    {
+      "nome": "Notebook",
+      "descricao": "Notebook",
+      "preco": 150,
+      "imagem": "https://picsum.photos/id/2/600/400",
+      "estoque": 0,
+      "id": 1
+    },
+    {
+      "nome": "Macbook",
+      "descricao": "Macbook m5 pro 128GB",
+      "preco": 250.75,
+      "imagem": "https://picsum.photos/id/2/600/400",
+      "estoque": 11,
+      "id": 2
+    }
+  ]
+}
