@@ -165,8 +165,6 @@ A mensagem de erro aparece abaixo do campo (`role="alert"`, ligada ao campo por 
 
 ## 7. Capturas de tela
 
-> Salvar as imagens em `docs/screenshots/` com os nomes abaixo.
-
 **1. Home com a listagem de produtos, incluindo um produto esgotado** — verifica o selo "Esgotado".
 
 ![Home com listagem](docs/screenshots/01-home.png)
